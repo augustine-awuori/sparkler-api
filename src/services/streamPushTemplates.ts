@@ -14,6 +14,8 @@
  * be a sparkle or a reply: that screen works out which. Resparkles, quotes and
  * anonymous replies set `skip_push` and go through our own route, because the
  * docs don't confirm a template can branch on a reaction's type or see custom fields.
+ * Newer clients send every reply, like, follow and DM through `/pushTokens` too
+ * (`/reply`, `/engagement`, `/message`); these templates stay for older app builds.
  */
 
 export type StreamFeedsPushEvent =
